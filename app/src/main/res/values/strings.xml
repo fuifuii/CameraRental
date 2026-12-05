@@ -1,3 +1,16 @@
 <resources>
-    <string name="app_name">CameraRental</string>
+    <string name="app_name">Camera Rental System</string>
+    <string name="tagline">Capture Every Moment</string>
+    <string name="splash_description">Rent your perfect camera and equipment for your next adventure.</string>
+    <string name="get_started">GET STARTED</string>
+    <string name="view_details">VIEW DETAILS</string>
+    <string name="rent_now">RENT NOW</string>
+    <string name="back">BACK</string>
+    <string name="home">HOME</string>
+    <string name="continue_text">CONTINUE</string>
+    <string name="confirm_rental">CONFIRM RENTAL</string>
+    <string name="view_my_rental">VIEW MY RENTAL</string>
+    <string name="login">LOGIN</string>
+    <string name="sign_up">SIGN UP</string>
+    <string name="logout">LOGOUT</string>
 </resources>
